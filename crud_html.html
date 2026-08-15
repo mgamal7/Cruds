@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Cruds</title>
+		<link rel="stylesheet" href="crud_css.css" />
+	</head>
+	<body>
+		<h1>CRUDS</h1>
+		<p id="titletop">Create Read Update Delete Search</p>
+		<div id="containerOne">
+			<input type="text" id="title" placeholder="Title" />
+			<div id="data">
+				<input
+					onkeyup="getTotal()"
+					type="number"
+					id="price"
+					placeholder="Price"
+				/>
+				<input
+					onkeyup="getTotal()"
+					type="number"
+					id="taxes"
+					placeholder="Taxes"
+				/>
+				<input onkeyup="getTotal()" type="number" id="ads" placeholder="Ads" />
+				<input
+					onkeyup="getTotal()"
+					type="number"
+					id="discount"
+					placeholder="Discount"
+				/>
+				<small id="total">Total</small>
+			</div>
+			<input type="text" id="count" placeholder="Count" />
+			<input type="text" id="category" placeholder="Category" />
+			<button id="createall">Create</button>
+			<input
+				onkeyup="innervalue(this.value)"
+				type="text"
+				id="search"
+				placeholder="Search"
+			/>
+			<div id="searchers">
+				<button onclick="searching(this.id)" id="st">Search by Title</button
+				><button onclick="searching(this.id)" id="sc">
+					Search by Category
+				</button>
+			</div>
+			<div><button id="deleteall">Delete All</button></div>
+			<table id="table">
+				<th>
+					<tr>
+						<td>ID</td>
+						<td>TITLE</td>
+						<td>PRICE</td>
+						<td>TAXES</td>
+						<td>ADS</td>
+						<td>DISCOUNT</td>
+						<td>TOTAL</td>
+						<td>Category</td>
+						<td><button id="update">Update</button></td>
+						<td><button id="delete">Delete</button></td>
+					</tr>
+					<!-- <tr>
+            <td>ID</td>
+            <td>TITLE</td>
+            <td>PRICE</td>
+            <td>TAXES</td>
+            <td>ADS</td>
+            <td>DISCOUNT</td>
+            <td>TOTAL</td>
+            <td>Category</td>
+            <td><button>Update</button></td>
+            <td><button>Delete</button></td>
+          </tr> -->
+				</th>
+			</table>
+		</div>
+		<script src="crud_js.js"></script>
+	</body>
+</html>

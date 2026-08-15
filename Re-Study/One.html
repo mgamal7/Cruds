@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Calculator</title>
+		<link rel="stylesheet" href="CSS_One.css" />
+	</head>
+	<body>
+		<div class="cal">Calculator</div>
+		<div id="container">
+			<div id="top">
+				<div id="output"></div>
+				<button onclick="prsReset()" id="reset">Reset</button>
+			</div>
+			<div id="numbersBox">
+				<div id="numsButtons">
+					<button onclick="prsOne()" id="one">1</button>
+					<button onclick="prsTwo()" id="two">2</button>
+					<button onclick="prsThree()" id="three">3</button>
+					<button onclick="prsFour()" id="four">4</button>
+					<button onclick="prsFive()" id="five">5</button>
+					<button onclick="prsSix()" id="six">6</button>
+					<button onclick="prsSeven()" id="seven">7</button>
+					<button onclick="prsEight()" id="eight">8</button>
+					<button onclick="prsNine()" id="nine">9</button>
+					<button onclick="prsComma()" id="comma">.</button>
+					<button onclick="prsZero()" id="zero">0</button>
+					<button onclick="prsEqual()" id="equal">=</button>
+				</div>
+				<div id="side">
+					<button onclick="prsPlus()" id="plus">+</button>
+					<button onclick="prsMinus()" id="minus">-</button>
+					<button onclick="prsMulti()" id="multiplied">*</button>
+					<button onclick="prsDivided()" id="divided">/</button>
+				</div>
+			</div>
+		</div>
+		<script src="JS.js"></script>
+	</body>
+</html>
